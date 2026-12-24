@@ -1,0 +1,7 @@
+Metric,Value
+Original rows,18154
+Exact duplicate rows removed,2
+Final rows,18152
+Missing CustomerKey,1
+Placeholder CustomerKey,1
+Missing email addresses,4

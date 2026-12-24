@@ -1,0 +1,10 @@
+Dataset,Original_Rows,Action,Rows_Affected
+AdventureWorks Sales Data 2020.csv,2630,Loaded and standardised column names,0
+AdventureWorks Sales Data 2021.csv,23935,Loaded and standardised column names,0
+AdventureWorks Sales Data 2022.csv,29481,Loaded and standardised column names,0
+Combined Sales,56046,Convert OrderDate to datetime,0
+Combined Sales,56046,Convert StockDate to datetime,0
+Combined Sales,56046,Convert ProductKey to numeric,0
+Combined Sales,56046,Convert TerritoryKey to numeric,0
+Combined Sales,56046,Convert OrderLineItem to numeric,0
+Combined Sales,56046,Convert OrderQuantity to numeric,0

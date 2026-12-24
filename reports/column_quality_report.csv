@@ -1,0 +1,68 @@
+Dataset,Column,Data_Type,Missing_Values,Unique_Values,Duplicate_Values
+AdventureWorks Calendar Lookup.csv,Date,str,0,912,0
+AdventureWorks Customer Lookup.csv,CustomerKey,str,1,18151,2
+AdventureWorks Customer Lookup.csv,Prefix,str,133,4,18149
+AdventureWorks Customer Lookup.csv,FirstName,str,6,666,17487
+AdventureWorks Customer Lookup.csv,LastName,str,6,372,17781
+AdventureWorks Customer Lookup.csv,BirthDate,str,3,8191,9962
+AdventureWorks Customer Lookup.csv,MaritalStatus,str,6,2,18151
+AdventureWorks Customer Lookup.csv,Gender,str,136,2,18151
+AdventureWorks Customer Lookup.csv,EmailAddress,str,6,18148,5
+AdventureWorks Customer Lookup.csv,AnnualIncome,float64,6,16,18137
+AdventureWorks Customer Lookup.csv,TotalChildren,float64,6,6,18147
+AdventureWorks Customer Lookup.csv,EducationLevel,str,6,5,18148
+AdventureWorks Customer Lookup.csv,Occupation,str,6,5,18148
+AdventureWorks Customer Lookup.csv,HomeOwner,str,6,2,18151
+AdventureWorks Product Categories Lookup.csv,ProductCategoryKey,int64,0,4,0
+AdventureWorks Product Categories Lookup.csv,CategoryName,str,0,4,0
+AdventureWorks Product Lookup.csv,ProductKey,int64,0,293,0
+AdventureWorks Product Lookup.csv,ProductSubcategoryKey,int64,0,37,256
+AdventureWorks Product Lookup.csv,ProductSKU,str,0,293,0
+AdventureWorks Product Lookup.csv,ProductName,str,0,293,0
+AdventureWorks Product Lookup.csv,ModelName,str,0,119,174
+AdventureWorks Product Lookup.csv,ProductDescription,str,0,115,178
+AdventureWorks Product Lookup.csv,ProductColor,str,50,9,283
+AdventureWorks Product Lookup.csv,ProductSize,str,0,19,274
+AdventureWorks Product Lookup.csv,ProductStyle,str,0,4,289
+AdventureWorks Product Lookup.csv,ProductCost,float64,0,111,182
+AdventureWorks Product Lookup.csv,ProductPrice,float64,0,107,186
+AdventureWorks Product Subcategories Lookup.csv,ProductSubcategoryKey,int64,0,37,0
+AdventureWorks Product Subcategories Lookup.csv,SubcategoryName,str,0,37,0
+AdventureWorks Product Subcategories Lookup.csv,ProductCategoryKey,int64,0,4,33
+AdventureWorks Returns Data.csv,ReturnDate,str,0,476,1333
+AdventureWorks Returns Data.csv,TerritoryKey,int64,0,8,1801
+AdventureWorks Returns Data.csv,ProductKey,int64,0,124,1685
+AdventureWorks Returns Data.csv,ReturnQuantity,int64,0,2,1807
+AdventureWorks Sales Data 2020.csv,OrderDate,str,0,365,2265
+AdventureWorks Sales Data 2020.csv,StockDate,str,0,446,2184
+AdventureWorks Sales Data 2020.csv,OrderNumber,str,0,2630,0
+AdventureWorks Sales Data 2020.csv,ProductKey,int64,0,44,2586
+AdventureWorks Sales Data 2020.csv,CustomerKey,int64,0,2630,0
+AdventureWorks Sales Data 2020.csv,TerritoryKey,int64,0,8,2622
+AdventureWorks Sales Data 2020.csv,OrderLineItem,int64,0,1,2629
+AdventureWorks Sales Data 2020.csv,OrderQuantity,int64,0,1,2629
+AdventureWorks Sales Data 2021.csv,OrderDate,str,0,365,23570
+AdventureWorks Sales Data 2021.csv,StockDate,str,0,460,23475
+AdventureWorks Sales Data 2021.csv,OrderNumber,str,0,10695,13240
+AdventureWorks Sales Data 2021.csv,ProductKey,int64,0,117,23818
+AdventureWorks Sales Data 2021.csv,CustomerKey,int64,0,9133,14802
+AdventureWorks Sales Data 2021.csv,TerritoryKey,int64,0,10,23925
+AdventureWorks Sales Data 2021.csv,OrderLineItem,int64,0,8,23927
+AdventureWorks Sales Data 2021.csv,OrderQuantity,int64,0,3,23932
+AdventureWorks Sales Data 2022.csv,OrderDate,str,0,181,29300
+AdventureWorks Sales Data 2022.csv,StockDate,str,0,286,29195
+AdventureWorks Sales Data 2022.csv,OrderNumber,str,0,11839,17642
+AdventureWorks Sales Data 2022.csv,ProductKey,int64,0,102,29379
+AdventureWorks Sales Data 2022.csv,CustomerKey,int64,0,10502,18979
+AdventureWorks Sales Data 2022.csv,TerritoryKey,int64,0,10,29471
+AdventureWorks Sales Data 2022.csv,OrderLineItem,int64,0,8,29473
+AdventureWorks Sales Data 2022.csv,OrderQuantity,int64,0,3,29478
+AdventureWorks Territory Lookup.csv,SalesTerritoryKey,int64,0,10,0
+AdventureWorks Territory Lookup.csv,Region,str,0,10,0
+AdventureWorks Territory Lookup.csv,Country,str,0,6,4
+AdventureWorks Territory Lookup.csv,Continent,str,0,3,7
+Product Category Sales (Unpivot Demo).csv,Date,str,0,5,15
+Product Category Sales (Unpivot Demo).csv,Product Category,str,0,4,16
+Product Category Sales (Unpivot Demo).csv,North Region,int64,0,15,5
+Product Category Sales (Unpivot Demo).csv,Central Region,int64,0,17,3
+Product Category Sales (Unpivot Demo).csv,South Region,int64,0,17,3

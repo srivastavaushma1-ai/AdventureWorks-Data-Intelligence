@@ -1,0 +1,5 @@
+Dataset,Original_Rows,Duplicates_Removed,Final_Rows,Missing_Cells
+AdventureWorks Calendar Lookup.csv,912,0,912,0
+AdventureWorks Product Categories Lookup.csv,4,0,4,0
+AdventureWorks Product Subcategories Lookup.csv,37,0,37,0
+AdventureWorks Territory Lookup.csv,10,0,10,0

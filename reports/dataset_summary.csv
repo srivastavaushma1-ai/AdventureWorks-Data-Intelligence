@@ -1,0 +1,12 @@
+Dataset,Rows,Columns,Duplicate_Rows,Missing_Cells
+AdventureWorks Calendar Lookup.csv,912,1,0,0
+AdventureWorks Customer Lookup.csv,18154,13,2,327
+AdventureWorks Product Categories Lookup.csv,4,2,0,0
+AdventureWorks Product Lookup.csv,293,11,0,50
+AdventureWorks Product Subcategories Lookup.csv,37,3,0,0
+AdventureWorks Returns Data.csv,1809,4,0,0
+AdventureWorks Sales Data 2020.csv,2630,8,0,0
+AdventureWorks Sales Data 2021.csv,23935,8,0,0
+AdventureWorks Sales Data 2022.csv,29481,8,0,0
+AdventureWorks Territory Lookup.csv,10,4,0,0
+Product Category Sales (Unpivot Demo).csv,20,5,0,0
